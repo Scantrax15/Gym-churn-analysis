@@ -1,6 +1,6 @@
-# 🏋️‍♂️ Customer Churn Analysis — Model Fitness
+#  Customer Churn Analysis — Model Fitness
 
-## 📌 Project Description
+##  Project Description
 
 This project analyzes customer behavior at Model Fitness, a gym chain, to understand and reduce customer churn.
 
@@ -8,7 +8,7 @@ Using data analysis, machine learning, and customer segmentation techniques, we 
 
 ---
 
-## 🎯 Objective
+##  Objective
 
 * Predict customer churn for the next month
 * Identify key factors driving churn
@@ -17,7 +17,7 @@ Using data analysis, machine learning, and customer segmentation techniques, we 
 
 ---
 
-## 📊 Dataset
+##  Dataset
 
 The dataset contains customer information, including:
 
@@ -29,7 +29,7 @@ The dataset contains customer information, including:
 
 ---
 
-## 🔍 Project Workflow
+##  Project Workflow
 
 ### 1. Exploratory Data Analysis (EDA)
 
@@ -59,7 +59,7 @@ The dataset contains customer information, including:
 
 ---
 
-## 🤖 Model Results
+##  Model Results
 
 **Logistic Regression performed best:**
 
@@ -71,7 +71,7 @@ The model effectively identifies customers at risk of churn.
 
 ---
 
-## 🧠 Key Insights
+##  Key Insights
 
 * Customer engagement is the strongest predictor of retention
 * Long-term contracts significantly reduce churn
@@ -80,7 +80,7 @@ The model effectively identifies customers at risk of churn.
 
 ---
 
-## 💡 Business Recommendations
+##  Business Recommendations
 
 * Increase customer engagement through incentives and programs
 * Promote long-term memberships
@@ -89,7 +89,7 @@ The model effectively identifies customers at risk of churn.
 
 ---
 
-## 🛠️ Technologies Used
+##  Technologies Used
 
 * Python
 * Pandas
@@ -100,7 +100,7 @@ The model effectively identifies customers at risk of churn.
 
 ---
 
-## 🚀 How to Run the Project
+##  How to Run the Project
 
 1. Clone the repository
 2. Create a virtual environment
